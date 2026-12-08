@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "orexray",
+  "version": "${version}",
+  "name": "Ore X-Ray",
+  "description": "Menampilkan ore berwarna menembus blok lain. Tekan X untuk on/off.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.orexray.OreXrayClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
